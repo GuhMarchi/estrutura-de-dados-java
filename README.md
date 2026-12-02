@@ -1,10 +1,10 @@
 # Estrutura de Dados em Java
 
-Exercícios acadêmicos desenvolvidos durante o segundo semestre de Análise e Desenvolvimento de Sistemas, na disciplina de Estrutura de Dados (Prova N1 e exercício complementar).
+Exercícios acadêmicos desenvolvidos durante o segundo semestre de Análise e Desenvolvimento de Sistemas, na disciplina de Estrutura de Dados.
 
 ## Exercícios
 
-### Análise de cidades — `Prova.N1`
+### Análise de cidades — `analise.AnaliseCidades`
 Utiliza vetores com dados fixos de cinco cidades para calcular:
 - Maior e menor índice de acidentes por mil veículos.
 - Média de veículos nas cinco cidades.
@@ -26,8 +26,8 @@ Na pasta do projeto, execute no terminal do macOS ou Linux:
 
 ```bash
 mkdir -p out
-javac -encoding UTF-8 -d out src/Main.java src/Prova/N1.java src/ExComplementar/ExComplementar.java
-java -cp out Prova.N1
+javac -encoding UTF-8 -d out src/Main.java src/analise/AnaliseCidades.java src/ExComplementar/ExComplementar.java
+java -cp out analise.AnaliseCidades
 java -cp out ExComplementar.ExComplementar
 ```
 
